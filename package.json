@@ -34,6 +34,6 @@
     "remark-rehype": "11.1.2",
     "typescript": "6.0.3",
     "unified": "11.0.5",
-    "vite": "8.2.2"
+    "vite": "8.2.4"
   }
 }
